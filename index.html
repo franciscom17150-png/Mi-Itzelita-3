@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paco ❤️ Itzel</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 360px;
+    border-radius: 22px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+h1 {
+    color: #e63946;
+    font-size: 24px;
+}
+
+p {
+    font-size: 18px;
+    color: #444;
+    margin: 20px 0;
+}
+
+.buttons {
+    position: relative;
+    height: 60px;
+}
+
+button {
+    padding: 12px 26px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#yes {
+    background: #e63946;
+    color: white;
+}
+
+#no {
+    background: #ccc;
+    color: #333;
+    position: absolute;
+    right: 0;
+}
+
+.message {
+    display: none;
+    font-size: 20px;
+    color: #e63946;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>💖 Itzel 💖</h1>
+    <p>
+        Desde que llegaste a mi vida, todo es más bonito.<br><br>
+        Con mucho cariño,<br>
+        <strong>Paco</strong> 💕
+    </p>
+
+    <p><strong>¿Quieres ser mi San Valentín?</strong></p>
+
+    <div class="buttons">
+        <button id="yes">Sí 💘</button>
+        <button id="no">No 🙈</button>
+    </div>
+
+    <div class="message" id="message">
+        💞 ¡Sabía que dirías que sí, Itzel! 💞<br>
+        Te quiero mucho 💖
+    </div>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+const yesBtn = document.getElementById("yes");
+const message = document.getElementById("message");
+
+function moveButton() {
+    const x = Math.random() * 120 - 60;
+    const y = Math.random() * 40 - 20;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+}
+
+noBtn.addEventListener("mouseover", moveButton);
+noBtn.addEventListener("touchstart", moveButton);
+
+yesBtn.addEventListener("click", () => {
+    message.style.display = "block";
+});
+</script>
+
+</body>
+</html>
