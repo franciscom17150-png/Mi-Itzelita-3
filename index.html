@@ -2,121 +2,274 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Paco ❤️ Itzel</title>
+<title>Para MI Niñita de ojitos bonitos</title>
 
 <style>
-body {
-    margin: 0;
-    font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+body{
+    margin:0;
+    background:#f2f0ed;
+    font-family:"Georgia", serif;
 }
 
-.card {
-    background: white;
-    width: 90%;
-    max-width: 360px;
-    border-radius: 22px;
-    padding: 30px 20px;
-    text-align: center;
-    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
-    animation: fadeIn 1s ease;
+.carta{
+    max-width:520px;
+    margin:auto;
+    padding:60px 20px 160px;
 }
 
-@keyframes fadeIn {
-    from { opacity: 0; transform: scale(0.9); }
-    to { opacity: 1; transform: scale(1); }
+/* HOJAS */
+.pagina{
+    background:#fff;
+    border-radius:28px;
+    padding:55px 40px;
+    margin-bottom:90px;
+    box-shadow:0 18px 35px rgba(0,0,0,0.12);
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s ease;
 }
 
-h1 {
-    color: #e63946;
-    font-size: 24px;
+.pagina.visible{
+    opacity:1;
+    transform:translateY(0);
 }
 
-p {
-    font-size: 18px;
-    color: #444;
-    margin: 20px 0;
+/* IMÁGENES */
+.imagen{
+    width:100%;
+    height:280px;
+    border-radius:22px;
+    background:#f6ece6;
+    margin-bottom:35px;
+    overflow:hidden;
 }
 
-.buttons {
-    position: relative;
-    height: 60px;
+.imagen img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
 }
 
-button {
-    padding: 12px 26px;
-    font-size: 16px;
-    border: none;
-    border-radius: 30px;
-    cursor: pointer;
+/* TEXTO */
+h1{
+    text-align:center;
+    font-weight:normal;
+    color:#6b5b54;
+    margin-bottom:30px;
 }
 
-#yes {
-    background: #e63946;
-    color: white;
+p{
+    text-align:center;
+    color:#6b5b54;
+    line-height:2.2;
+    font-size:18px;
+    margin:0;
 }
 
-#no {
-    background: #ccc;
-    color: #333;
-    position: absolute;
-    right: 0;
+/* TEMPORIZADOR */
+.timer{
+    text-align:center;
+    font-size:17px;
+    color:#6b5b54;
+    line-height:2;
 }
 
-.message {
-    display: none;
-    font-size: 20px;
-    color: #e63946;
-    margin-top: 20px;
+/* BOTONES */
+.opciones{
+    position:relative;
+    height:120px;
+    margin-top:50px;
+}
+
+.cuadro{
+    width:120px;
+    height:55px;
+    border:2px solid #c8bdb6;
+    border-radius:14px;
+    background:#f7f3f0;
+    font-size:18px;
+    font-family:"Georgia", serif;
+    cursor:pointer;
+    color:#6b5b54;
+    position:absolute;
+}
+
+#si{ left:40px; }
+#no{ right:40px; }
+
+/* CONFETI */
+.confeti{
+    position:fixed;
+    top:-10px;
+    width:10px;
+    height:10px;
+    animation:caer 3s linear forwards;
+}
+
+@keyframes caer{
+    to{
+        transform:translateY(100vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* CELEBRACIÓN */
+#celebracion{
+    display:none;
+    margin-top:40px;
+    font-size:22px;
+    text-align:center;
+    color:#b76e79;
 }
 </style>
 </head>
 
 <body>
 
-<div class="card">
-    <h1>💖 Itzel 💖</h1>
-    <p>
-        Desde que llegaste a mi vida, todo es más bonito.<br><br>
-        Con mucho cariño,<br>
-        <strong>Paco</strong> 💕
-    </p>
+<div class="carta">
 
-    <p><strong>¿Quieres ser mi San Valentín?</strong></p>
-
-    <div class="buttons">
-        <button id="yes">Sí 💘</button>
-        <button id="no">No 🙈</button>
+    <!-- HOJA 1 -->
+    <div class="pagina">
+        <div class="imagen"><img src="img12.jpg"></div>
+        <h1>Para Mi niñita de ojitos bonitos</h1>
+        <p>
+            No fuiste algo planeado.  
+            Simplemente pasó, y paso de la mejor manera posible.  
+            <br><br>
+            Y desde ese momento,  
+            algo en mí cambió sin pedir permiso, sin saber, unicamnete tu y tu poder de enamorarme.
+        </p>
     </div>
 
-    <div class="message" id="message">
-        💞 ¡Sabía que dirías que sí, Itzel! 💞<br>
-        Te quiero mucho 💖
+    <!-- HOJA 2 -->
+    <div class="pagina">
+        <div class="imagen"><img src="img13.jpg"></div>
+        <p>
+            Me gusta cómo llegaste sin hacer ruido,llegaste casi gritando  
+            pero te quedaste haciendo hogar.  
+            <br><br>
+            Contigo, todo se siente  
+            un poco más en calma., tan solo que cuando te enfureces, nananan 
+        </p>
     </div>
+
+    <!-- HOJA 3 -->
+    <div class="pagina">
+        <div class="imagen"><img src="img14.jpg"></div>
+        <p>
+            Pacoooo, tu chititooo, no promete perfección,  
+            promete intención.  
+            <br><br>
+            Promete quedarse  
+            incluso en los días simples y hasta los imposibles, de eso no tengas duda....
+        </p>
+    </div>
+
+    <!-- HOJA 4 -->
+    <div class="pagina">
+        <div class="imagen"><img src="img15.jpg"></div>
+        <p>
+            A ti, Itzelita.  
+            A ti, colachon de melón.  
+            <br><br>
+            A este lugar  
+            donde mi corazon se siente tan regañado pero a la vez tan amado, en donde puedo ser yo , en donde puedo recibir y dsr lo que necesito.Te pregunto....
+        </p>
+    </div>
+
+    <!-- TEMPORIZADOR + CANCIÓN -->
+    <div class="pagina">
+        <div class="timer" id="contador"></div>
+
+        <iframe style="border-radius:12px; margin-top:35px"
+        src="https://open.spotify.com/embed/track/1JSTJqkT5qHq8MDJnJbRE1"
+        width="100%" height="152"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+    </div>
+
+    <!-- PREGUNTA FINAL -->
+    <div class="pagina">
+        <p>
+            ¿Quieres ser mi San Valentín?Jejeje
+            <br><br>
+            Je t'aime💕
+        </p>
+
+        <div class="opciones">
+            <button class="cuadro" id="si" onclick="celebrar()">Sí</button>
+            <button class="cuadro" id="no">No</button>
+        </div>
+
+        <div id="celebracion">
+            Sabía que dirías que sí.  
+            Gracias por toroooo.
+        </div>
+    </div>
+
 </div>
 
 <script>
-const noBtn = document.getElementById("no");
-const yesBtn = document.getElementById("yes");
-const message = document.getElementById("message");
+/* ANIMACIÓN HOJAS */
+const paginas=document.querySelectorAll('.pagina');
+function mostrar(){
+    paginas.forEach(p=>{
+        const r=p.getBoundingClientRect();
+        if(r.top<window.innerHeight-120){
+            p.classList.add("visible");
+        }
+    });
+}
+window.addEventListener("scroll",mostrar);
+mostrar();
 
-function moveButton() {
-    const x = Math.random() * 120 - 60;
-    const y = Math.random() * 40 - 20;
-    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+/* TEMPORIZADOR */
+const inicio=new Date("2025-10-19T00:00:00");
+function actualizar(){
+    const ahora=new Date();
+    let diff=ahora-inicio;
+
+    if(diff<0){
+        contador.innerHTML="El tiempo a tu lado jamas es suficiente:(,<br>por que siempre necesito MAS Y MAAAAAAAS.";
+        return;
+    }
+
+    const d=Math.floor(diff/86400000);
+    diff%=86400000;
+    const h=Math.floor(diff/3600000);
+    diff%=3600000;
+    const m=Math.floor(diff/60000);
+    const s=Math.floor(diff/1000);
+
+    contador.innerHTML=
+    "Tiempo desde que me dejaste de decir Ni simis nidi el 19 de octubre de 2025<br><br>"+
+    d+" días · "+h+" horas · "+m+" minutos · "+s+" segundos";
+}
+setInterval(actualizar,1000);
+actualizar();
+
+/* NO IMPOSIBLE */
+const no=document.getElementById("no");
+no.addEventListener("touchstart",moverNo);
+no.addEventListener("mouseover",moverNo);
+function moverNo(){
+    no.style.transform=`translate(${Math.random()*60}px,${Math.random()*40}px)`;
 }
 
-noBtn.addEventListener("mouseover", moveButton);
-noBtn.addEventListener("touchstart", moveButton);
-
-yesBtn.addEventListener("click", () => {
-    message.style.display = "block";
-});
+/* CELEBRAR */
+function celebrar(){
+    document.getElementById("celebracion").style.display="block";
+    for(let i=0;i<140;i++){
+        const c=document.createElement("div");
+        c.className="confeti";
+        c.style.left=Math.random()*100+"vw";
+        c.style.background=`hsl(${Math.random()*360},70%,75%)`;
+        c.style.animationDuration=2+Math.random()*2+"s";
+        document.body.appendChild(c);
+        setTimeout(()=>c.remove(),4000);
+    }
+}
 </script>
 
 </body>
